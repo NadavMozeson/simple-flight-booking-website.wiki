@@ -65,7 +65,7 @@ The database is designed to efficiently manage flight-related operations. It inc
 2. **Flights**: Contains flight schedules, pricing, and availability.
 3. **Bookings**: Tracks passenger bookings and their statuses.
 
-View the full schema on the [Database Schema](./Database-Schema) page.
+View the full schema on the [Database Schema](./Database-Schema-Architecture) page.
 
 ---
 
