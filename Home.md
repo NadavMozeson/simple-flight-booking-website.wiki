@@ -12,7 +12,6 @@ Welcome to the **Flight Booking System** Wiki! This platform enables users to br
 4. [Database Schema](#database-schema)
 5. [API Endpoints](#api-endpoints)
 6. [Setup Guide](#setup-guide)
-7. [Contributing](#contributing)
 
 ---
 
