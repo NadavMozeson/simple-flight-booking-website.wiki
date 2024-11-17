@@ -86,7 +86,7 @@ To set up the project locally, follow these steps:
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/NadavMozeson/simple-flight-booking-website
    ```
 
 2. **Install dependencies**:
@@ -116,7 +116,3 @@ To set up the project locally, follow these steps:
    ```
 
 For a detailed guide, visit the [Setup Guide](./Setup-Guide) page.
-
----
-
-Thank you for visiting the **Flight Booking System** Wiki!
